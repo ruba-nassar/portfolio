@@ -13,38 +13,28 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              I’m a Software Engineer who loves transforming ideas into
-              reliable, scalable products. Over time, I’ve explored several
-              technologies and found my passion in building high-performance
-              systems and intuitive user experiences.
+            I’m the creator behind Boost Services, where I help individuals and businesses bring their digital presence to life. I specialize in building custom portfolios, modern websites, brand identity revamps, and professionally designed CVs that truly represent your skills and goals.
               <br />
               <br />
-              I’m proficient in
+              I focus on building  
               <i>
                 <b className="purple">
                   {" "}
-                  JavaScript, C++, Rust, Node.js, and Java{" "}
+                 portfolio websites{" "}  , personal sites{" "}   , and business landing pages{" "}
                 </b>
               </i>
-              — and I enjoy working across both backend and frontend stacks.
+             — all with modern UI, smooth interactions, and a branding style that feels consistent and intentional.
               <br />
               <br />
-              My key areas of interest include developing
-              <i>
+I also specialize in              <i>
                 <b className="purple">
                   {" "}
-                  Web Applications, Blockchain Solutions,{" "}
+                  rebranding{" "}
                 </b>
               </i>
-              and exploring new ways to bridge on-chain and off-chain systems.
+, helping clients refresh their image with new colors, typography, and messaging. And for those starting their journey, I design professional CVs that are visually clear, ATS-friendly, and easy to update.               <br />
               <br />
-              <br />
-              Whenever possible, I love building projects with
-              <b className="purple"> Node.js </b> and modern frameworks like{" "}
-              <i>
-                <b className="purple">React.js</b> and{" "}
-                <b className="purple">Next.js</b>.
-              </i>
+             
             </p>
           </Col>
           <Col md={4} className="myAvtar">
